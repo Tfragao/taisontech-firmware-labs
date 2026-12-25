@@ -1,0 +1,32 @@
+# STM32CubeIDE workspace
+.metadata/
+
+# Build directories
+Debug/
+Release/
+build/
+
+# Compiled binaries
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.a
+
+# Debug files
+*.launch
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
